@@ -236,8 +236,8 @@ case "$OS" in
   *) log_error "Unsupported OS: $OS"; exit 1 ;;
 esac
 
-# Version to use (default: v1.1.1, matching action.yml)
-VERSION="${INPUT_VERSION:-v1.1.1}"
+# Version to use (default: v1.1.3, matching action.yml)
+VERSION="${INPUT_VERSION:-v1.1.3}"
 REPO="${INPUT_REPO:-soulteary/github-profile-trophy}"
 BINARY_NAME="github-profile-trophy-${SUFFIX}"
 BINARY="$(mktemp)"

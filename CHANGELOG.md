@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.2] - 2027-01-01
+
+Default to github-profile-trophy v1.1.3 in the Action and shell entry point. Keep explicit engine versions and update the examples in all languages.
+
 ## [1.3.1] - 2026-11-26
 
 Pin the default trophy engine to the existing github-profile-trophy v1.1.1 release.
